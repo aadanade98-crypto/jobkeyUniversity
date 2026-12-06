@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Snake | Arcade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="game-container">
+
+        <header class="header">
+            <div>
+                <p class="eyebrow">ARCADE CLASSICS</p>
+                <h1>NEON <span>SNAKE</span></h1>
+                <p class="subtitle">Eat. Grow. Survive.</p>
+            </div>
+            <div class="live-indicator">
+                <span></span> LIVE GAME
+            </div>
+        </header>
+
+        <section class="stats">
+            <div class="stat-card">
+                <span>SCORE</span>
+                <strong id="score">0</strong>
+            </div>
+            <div class="stat-card">
+                <span>BEST SCORE</span>
+                <strong id="highScore">0</strong>
+            </div>
+        </section>
+
+        <section class="board-wrapper">
+            <div class="board-top">
+                <span>GAME BOARD</span>
+                <span id="status">● PLAYING</span>
+            </div>
+
+            <div class="canvas-container">
+                <canvas id="gameCanvas" width="600" height="600"></canvas>
+
+                <div id="overlay" class="overlay hidden">
+                    <div class="overlay-content">
+                        <div class="game-icon">🐍</div>
+                        <h2 id="overlayTitle">GAME OVER</h2>
+                        <p id="overlayMessage">You scored 0 points!</p>
+                        <button id="restartButton">PLAY AGAIN ↻</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="game-actions">
+            <button id="pauseButton" class="secondary-button">Ⅱ PAUSE</button>
+            <button id="restartSmall" class="secondary-button">↻ RESTART</button>
+        </div>
+
+        <section class="mobile-controls">
+            <p>TOUCH CONTROLS</p>
+            <div class="control-grid">
+                <span></span>
+                <button data-direction="up">▲</button>
+                <span></span>
+                <button data-direction="left">◀</button>
+                <button data-direction="down">▼</button>
+                <button data-direction="right">▶</button>
+            </div>
+        </section>
+
+        <footer>
+            <p>USE ARROW KEYS OR WASD TO MOVE</p>
+            <p>© 2026 NEON SNAKE ARCADE</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
